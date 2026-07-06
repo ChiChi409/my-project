@@ -1,0 +1,32 @@
+yiliaoxiaoche\system_stm32f4xx.o: ../Core/Src/system_stm32f4xx.c
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Include/core_cm4.h
+yiliaoxiaoche\system_stm32f4xx.o: D:\Program Files (x86)\keil5\core\ARM\ARMCC\Bin\..\include\stdint.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Include/cmsis_version.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Core/Inc/stm32f4xx_hal_conf.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+yiliaoxiaoche\system_stm32f4xx.o: D:\Program Files (x86)\keil5\core\ARM\ARMCC\Bin\..\include\stddef.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+yiliaoxiaoche\system_stm32f4xx.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h

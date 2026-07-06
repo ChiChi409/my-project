@@ -1,0 +1,34 @@
+yiliaoxiaoche\pid.o: ..\control\pid.c
+yiliaoxiaoche\pid.o: ../Core/Inc/main.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+yiliaoxiaoche\pid.o: ../Core/Inc/stm32f4xx_hal_conf.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Include/core_cm4.h
+yiliaoxiaoche\pid.o: D:\Program Files (x86)\keil5\core\ARM\ARMCC\Bin\..\include\stdint.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Include/cmsis_version.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+yiliaoxiaoche\pid.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+yiliaoxiaoche\pid.o: D:\Program Files (x86)\keil5\core\ARM\ARMCC\Bin\..\include\stddef.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+yiliaoxiaoche\pid.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+yiliaoxiaoche\pid.o: ..\control\pid.h
